@@ -481,8 +481,7 @@ const auditFlags = new Set(
     .readFileSync("evidence/coordinates.csv", "utf8")
     .split("\n")
     .filter((s) => s.includes("different district"))
-    .map((s) => s.split(",")[0])
-    .concat(["P1-II-52-242"]),
+    .map((s) => s.split(",")[0]),
 );
 const catalogue = new Map();
 for (const [key, list] of peopleBy) {
@@ -502,7 +501,6 @@ const citations = (x) =>
     })
     .join("<br>");
 const how = (x) => {
-  if (x.id === "P1-II-52-242") return T("conflict");
   if (x.list_reason)
     return T(x.list_reason === "no_district_recorded" ? "missing" : "unknown");
   if (x.match_method === "event_place") return T("eventPlace");

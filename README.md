@@ -1,6 +1,6 @@
 # Freedom Martyrs Atlas
 
-A static English and Hindi memorial and searchable district index for 1857–1947. This checkout is a private release candidate. It includes the screened website data, site generator and tests. It excludes the dictionary PDFs, the unfiltered input archive and original extracted text.
+A static English and Hindi memorial and searchable district index for 1857–1947. Live at https://freedommartyrsatlas.vercel.app. It includes the screened website data, site generator and tests. It excludes the dictionary PDFs, the unfiltered input archive and original extracted text.
 
 ## Run and verify
 
@@ -43,9 +43,9 @@ python3 tests/offline.py ../Freedom-Martyrs-Atlas.html /path/to/chrome
 
 ## Publishing plan
 
-Keep the repository private pending permission and corrections. Proposed GitHub repository name is freedom-atlas. Vercel can build with npm run build and serve dist using vercel.json. The SITE_URL environment variable should be the final HTTPS origin without a trailing slash for canonical Open Graph links. VERCEL_URL is the preview fallback. Without either, image references stay root-relative.
+Published 18 December 2026 by the owner as a public repository (freedom-atlas). A request for written permission has been sent to the ICHR; the site shows facts and page references only. Vercel can build with npm run build and serve dist using vercel.json. The SITE_URL environment variable should be the final HTTPS origin without a trailing slash for canonical Open Graph links. VERCEL_URL is the preview fallback. Without either, image references stay root-relative.
 
-After receiving the ICHR response and clearing applicable conditions, connect the repository to Vercel, check the preview, run BASE_URL with npm run e2e against it, then promote to production and repeat the checks. Verify the deployed host on phone and desktop before adding the profile link. No host has been reserved in this checkout.
+The repository is connected to Vercel and deploys on push. After each deployment, run BASE_URL=https://freedommartyrsatlas.vercel.app npm run e2e and check the site on a phone and a desktop.
 
 ## Credits
 
