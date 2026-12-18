@@ -1,34 +1,42 @@
 {
   "name": "atlas",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "An English and Hindi district atlas of India’s freedom struggle, 1857–1947.",
   "scripts": {
     "test": "vitest run tests/integrity.test.ts",
-    "build": "vite build",
-    "dev": "vite"
+    "build": "node scripts/map.mjs && vite build && node scripts/pages.mjs",
+    "dev": "vite",
+    "e2e": "sh scripts/browser.sh",
+    "typecheck": "tsc --noEmit",
+    "preview": "vite preview",
+    "speed": "bash scripts/speed.sh",
+    "offline": "python3 scripts/offline.py",
+    "audit": "python3 tests/build.py"
   },
   "keywords": [],
-  "author": "",
+  "author": "Shrey Gol",
   "license": "MIT",
   "type": "module",
   "dependencies": {
     "@fontsource/mukta": "^5.3.1",
     "@fontsource/tiro-devanagari-hindi": "^5.3.1",
     "@playwright/test": "^1.66.1",
+    "@resvg/resvg-js": "^2.6.2",
     "@types/d3": "^7.4.3",
     "@types/node": "^26.6.12",
     "@types/topojson-client": "^3.1.5",
     "axe-core": "^4.14.1",
     "d3": "^7.9.2",
     "lighthouse": "^13.9.0",
-    "minisearch": "^7.2.0",
     "topojson-client": "^3.1.0",
     "topojson-server": "^3.0.1",
     "topojson-simplify": "^3.0.3",
     "typescript": "^7.1.2",
     "vite": "^8.4.4",
-    "vitest": "^5.1.2",
-    "world-atlas": "^2.0.2"
+    "vitest": "^5.1.2"
+  },
+  "devDependencies": {
+    "@sparticuz/chromium": "^158.0.1",
+    "prettier": "^3.10.3"
   }
 }
