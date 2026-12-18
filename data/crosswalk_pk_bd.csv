@@ -1,0 +1,72 @@
+key,district,shapeName,status
+PK-peshawar-district,Peshawar District,Peshawar,matched
+PK-shekhupura-district,Shekhupura District,Sheikhpura,matched
+PK-lahore-district,Lahore District,Lahore,matched
+PK-jhelum-district,Jhelum District,Jhelum,matched
+PK-gujranwala-district,Gujranwala District,Gujranwala,matched
+PK-sialkot,Sialkot,Sialkot,matched
+PK-faisalabad-district,Faisalabad District,Faisalabad,matched
+PK-karachi-south-district,Karachi South District,Karachi,broader
+PK-kasur,Kasur,Kasur,matched
+PK-rawalpindi-district,Rawalpindi District,Rawalpindi,matched
+PK-attock-district,Attock District,Attock,matched
+PK-hyderabad-district,Hyderabad District,Hyderabad,matched
+PK-gujrat-district,Gujrat District,Gujrat,matched
+PK-mardan,Mardan,Mardan,matched
+PK-sahiwal-district,Sahiwal District,Sahiwal,matched
+PK-narowal-district,Narowal District,Narowal,matched
+PK-abbottabad-district,Abbottabad District,Abbottabad,matched
+PK-multan-district,Multan District,Multan,matched
+PK-chakwal-district,Chakwal District,Chakwal,matched
+PK-hafizabad-district,Hafizabad District,Hafizabad,matched
+PK-dera-ismail-khan,Dera Ismail Khan,Dera Ismail Khan,matched
+PK-bannu-district,Bannu District,Bannu,matched
+PK-kohat,Kohat,Kohat,matched
+PK-bahawalpur-district,Bahawalpur District,Bahawalpur,matched
+PK-har-pur-district,Harīpur District,Haripur,matched
+PK-chitral-district,Chitral District,Chitral,matched
+PK-jhang-district,Jhang District,Jhang,matched
+PK-musa-khel-district,Musa Khel District,Musakhel,matched
+PK-mandi-bahauddin-district,Mandi Bahauddin District,Mandi Bahauddin,matched
+PK-khanewal-district,Khanewal District,Khanewal,matched
+PK-rajanpur,Rajanpur,Rajanpur,matched
+PK-lower-kohistan-district,Lower Kohistan District,Kohistan,broader
+PK-qila-abdullah-district,Qila Abdullah District,Qilla Abdullah,matched
+PK-nankana-sahib-district,Nankana Sahib District,,unmatched
+PK-toba-tek-singh-district,Toba Tek Singh District,Toba Tek Singh,matched
+PK-sargodha-district,Sargodha District,Sargodha,matched
+PK-sukkur-district,Sukkur District,Sukkur,matched
+PK-shikarpur-district,Shikarpur District,Shikarpur,matched
+PK-quetta-district,Quetta District,Quetta,matched
+PK-malakand-protected-area,Malakand Protected Area,Malakand,matched
+BD-chittagong,Chittagong,Chittagong,matched
+BD-dhaka,Dhaka,Dhaka,matched
+BD-dinajpur,Dinajpur,Dinajpur,matched
+BD-cumilla,Cumilla,Comilla,matched
+BD-mymensingh,Mymensingh,Mymensingh,matched
+BD-sylhet,Sylhet,Sylhet,matched
+BD-pabna,Pabna,Pabna,matched
+BD-madaripur,Madaripur,Madaripur,matched
+BD-faridpur,Faridpur,Faridpur,matched
+BD-munshiganj,Munshiganj,Munshiganj,matched
+BD-khulna,Khulna,Khulna,matched
+BD-rangpur,Rangpur,Rangpur,matched
+BD-rajshahi,Rajshahi,Rajshahi,matched
+BD-barisal,Barisal,Barisal,matched
+BD-manikganj,Manikganj,Manikganj,matched
+BD-bogra,Bogra,Bogra,matched
+BD-tangail,Tangail,Tangail,matched
+BD-bhola,Bhola,Bhola,matched
+BD-gazipur,Gazipur,Gazipur,matched
+BD-jamalpur,Jamalpur,Jamalpur,matched
+BD-brahmanbaria,Brahmanbaria,Brahamanbaria,matched
+BD-kishoregonj,Kishoregonj,Kishoreganj,matched
+BD-chapai-nababganj,Chapai Nababganj,Nawabganj,matched
+BD-kushtia,Kushtia,Kushtia,matched
+BD-satkhira,Satkhira,Satkhira,matched
+BD-maulvibazar,Maulvibazar,Maulvibazar,matched
+BD-sunamganj,Sunamganj,Sunamganj,matched
+BD-noakhali,Noakhali,Noakhali,matched
+BD-narail,Narail,Narail,matched
+BD-shariatpur,Shariatpur,Shariatpur,matched
+BD-joypurhat,Joypurhat,Joypurhat,matched

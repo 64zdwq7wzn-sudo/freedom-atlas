@@ -1,0 +1,18 @@
+{
+ "total": 12977,
+ "placed": 10750,
+ "province_lists": 2227,
+ "by_method": {
+  "town": 5384,
+  "old_district_hq": 3057,
+  "review": 2227,
+  "village": 1757,
+  "event_place": 552
+ },
+ "by_reason": {
+  "no_district_recorded": 1675,
+  "place_not_identified": 552
+ },
+ "districts_with_martyrs": 514,
+ "districts_total": 856
+}
