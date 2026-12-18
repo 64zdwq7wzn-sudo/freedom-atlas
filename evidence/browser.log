@@ -1,0 +1,41 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> atlas@1.0.0 e2e
+> sh scripts/browser.sh
+
+PASS home page
+PASS district page
+PASS empty page
+PASS state page
+PASS province page
+PASS person page
+PASS listed page
+PASS event page
+PASS movement page
+PASS ina page
+PASS about page
+PASS districts page
+PASS events page
+PASS movements page
+PASS provinces page
+PASS timeline page
+PASS search page
+PASS lost page
+PASS search, typo tolerance, historic name
+PASS map tooltip, borders, labels and keyboard
+PASS empty district and province
+PASS event sources and missing INA
+PASS timeline, Hindi switch and reduced motion
+PASS filters persist in URL
+IN-77 Pages:           1 Page size:       594.96 x 841.92 pts (A4)
+Print matches 735 / 735
+IN-27 Pages:           1 Page size:       594.96 x 841.92 pts (A4)
+Print matches 591 / 591
+IN-6 Pages:           1 Page size:       594.96 x 841.92 pts (A4)
+Print matches 0 / 0
+IN-549 Pages:           1 Page size:       594.96 x 841.92 pts (A4)
+Print matches 0 / 0
+IN-31 Pages:           1 Page size:       594.96 x 841.92 pts (A4)
+Print matches 31 / 31
+PASS single A4 print
+Runtime errors [] Failed checks []

@@ -12,3 +12,18 @@
 - The ten largest district rolls fit one A4 sheet in Chromium. Text extraction recovered every name on the five browser print samples. High-count rolls use very small print. Review a physical output before mass printing.
 - The source screen found 2,967 field actions, comprising 2,816 prefixes and 151 omissions. No person was removed. The address-only overlaps are logged separately. Review the list before publication. Identifying every OCR or parsing defect is beyond the reach of string tests.
 - See evidence/placement-review.csv for the 44 ADM2 exceptions and one source-location conflict. This release does not silently reassign any of them.
+
+## Final local run
+
+| Check | Result |
+| --- | --- |
+| TypeScript | Passed |
+| Vitest | 6 passed |
+| Playwright | 25 passed, including axe scans on 18 page types and 320 px overflow checks |
+| Internal links | 14,792 distinct internal URLs, none missing |
+| Output | 13,936 HTML files, 857 share images |
+| Initial JS | 39,326 bytes gzipped |
+| Lighthouse mobile home | Performance 96, accessibility 100 |
+| Lighthouse mobile Amritsar | Performance 100, accessibility 100 |
+
+Lighthouse 13.9.0 ran locally with headless Chromium. Scores vary between runs. The final build defers formatting of the print roll until print time. Earlier scores are retained for comparison.

@@ -1,0 +1,46 @@
+ID,Name,Assigned district,Containing ADM2,Issue,Source volume,Printed page
+P1-I-108-666,Gopal Singh,Harīpur District,Islamabad Capital Territory,different district,1-I,95
+P1-I-246-1692,Nanak,Attock District,Rawalpindi,different district,1-I,233
+P1-II-89-429,Deoraj alias Tota Ram,Bannu District,North Waziristan,different district,1-II,77
+P1-II-158-805,Jag Mal,Rajanpur,Dera Ghazi Khan,different district,1-II,146
+P1-II-185-952,Kasam Ali,Lower Kohistan District,Kohistan,broader,1-II,173
+P1-II-185-954,Kashmira Singh,Kasur,Lahore,different district,1-II,173
+P1-II-233-1237,Mota Singh,Nankana Sahib District,Sheikhpura,unmatched,1-II,221
+P1-II-251-1341,Nihal Singh,Bannu District,North Waziristan,different district,1-II,239
+P1-II-336-1821,Tara Singh,Sialkot,Narowal,different district,1-II,324
+P1-II-352-1895,Waryam Singh,Sahiwal District,Okara,different district,1-II,340
+P3-23-40,Amber Aheer,Karachi South District,Karachi,broader,3,10
+P3-40-118,Bandidoopadia,Karachi South District,Karachi,broader,3,27
+P3-45-143,Bhagas Passee,Karachi South District,Karachi,broader,3,32
+P3-51-169,Bheekail Aheer,Karachi South District,Karachi,broader,3,38
+P3-53-181,Bhowanee Morai,Karachi South District,Karachi,broader,3,40
+P3-55-190,Bindo Aheer,Karachi South District,Karachi,broader,3,42
+P3-61-217,Butawar Passee,Karachi South District,Karachi,broader,3,48
+P3-69-243,Daeedeen Lohar,Karachi South District,Karachi,broader,3,56
+P3-72-257,Dattatraya,Karachi South District,Karachi,broader,3,59
+P3-73-261,Davee Talee,Karachi South District,Karachi,broader,3,60
+P3-88-323,G. Morai,Karachi South District,Karachi,broader,3,75
+P3-108-420,Gurbur,Karachi South District,Karachi,broader,3,95
+P3-110-424,Halka Chowbay,Karachi South District,Karachi,broader,3,97
+P3-118-462,Hunnuman Morai,Karachi South District,Karachi,broader,3,105
+P3-124-484,Issbundun Passee,Karachi South District,Karachi,broader,3,111
+P3-133-522,Joorail Talee,Karachi South District,Karachi,broader,3,120
+P3-136-533,Kaeem,Karachi South District,Karachi,broader,3,123
+P3-156-621,Laadu Aheer,Karachi South District,Karachi,broader,3,143
+P3-159-634,Lalla Luximrao,Karachi South District,Karachi,broader,3,146
+P3-159-635,Lallas Aheer,Karachi South District,Karachi,broader,3,146
+P3-164-658,Luxman Misser,Karachi South District,Karachi,broader,3,151
+P3-178-722,Matadeo Bulia,Karachi South District,Karachi,broader,3,165
+P3-181-734,Meetha Deen,Karachi South District,Karachi,broader,3,168
+P3-182-740,Menghraj,Karachi South District,Karachi,broader,3,169
+P3-233-959,Ram Rattan Lula,Karachi South District,Karachi,broader,3,220
+P3-239-990,Ramdeen Aheer,Karachi South District,Karachi,broader,3,226
+P3-240-991,Ramdeen Panday,Karachi South District,Karachi,broader,3,227
+P3-240-992,Ramdeen Passee,Karachi South District,Karachi,broader,3,227
+P3-248-1030,Rissaw Coree,Karachi South District,Karachi,broader,3,235
+P3-257-1071,Seetaram Burai,Karachi South District,Karachi,broader,3,244
+P3-260-1081,Shaikh Beechaie,Karachi South District,Karachi,broader,3,247
+P3-260-1082,Shaikh Peer Bux,Karachi South District,Karachi,broader,3,247
+PA23,Mohammad Sufi,Malakand Protected Area,Lower Dir,different district,1-II,345
+PA25,Mst. Shurba,Abbottabad District,Haripur,different district,1-II,345
+P1-II-52-242,Bhagat Singh,Ferozepur,,Entry records birthplace Banga in Lyallpur. The export assigns an event site.,1-II,40
