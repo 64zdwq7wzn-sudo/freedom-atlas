@@ -1,0 +1,7 @@
+screenshots
+evidence/*.log
+dist
+node_modules
+*.pdf
+.env*
+data/private
