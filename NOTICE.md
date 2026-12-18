@@ -1,6 +1,6 @@
 # Credits and scope of licences
 
-The MIT licence covers the project software. Original editorial material is available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Third-party works retain their own terms. Keep the repository and offline edition private while permission is outstanding.
+The MIT licence covers the project software. Original editorial material is available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Third-party works retain their own terms. Published by the owner on 18 December 2026; a request for written permission from the ICHR is outstanding. Corrections and rights-holder requests are welcome through the repository.
 
 - Ministry of Culture, Government of India and Indian Council of Historical Research. [Dictionary of Martyrs: India’s Freedom Struggle (1857–1947)](https://culture.gov.in/dictionary-martyrs-indias-freedom-struggle), 2019. Rights in the original publication remain with its rights holders. Volume 5 uses printed citations only. The project has no implied official endorsement.
 - Local Government Directory district boundaries and Survey of India village points via [india-geodata](https://github.com/yashveeeeeeer/india-geodata), CC0 per supplied source notes. The project simplified the district topology and derived locators and overview maps.

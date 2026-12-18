@@ -8,9 +8,9 @@ Searching Lyallpur brings up Faisalabad and records connected to the old name. A
 
 ## Keeping uncertainty visible
 
-The seven source PDFs produced 12,977 records after deduplication and the inclusion of two appendices. Of these, 10,750 have district assignments. The other 2,227 remain on province lists, including 552 records with a place name that could not be matched. The atlas distinguishes a home from a district headquarters or event location.
+The seven volumes produce 12,913 martyrs, including both appendices of Volume 1 Part II, after 81 double entries in the books were merged by reading both entries. Of these, 10,700 have district assignments. The other 2,213 remain on province lists, including 554 records with a place name that could not be matched. The atlas distinguishes a home from a district headquarters or event location.
 
-One source check showed why those distinctions matter. Bhagat Singh’s entry gives Banga in Lyallpur as his birthplace. The initial export used Ferozepur as an event location. The atlas flags the discrepancy and retains the page reference for review.
+One source check showed why those distinctions matter. Bhagat Singh’s entry gives Banga in Lyallpur as his birthplace, but an early export placed him in Ferozepur. The parser was fixed and he now sits in Faisalabad, the present-day district for Lyallpur.
 
 ## Engineering and evaluation
 
