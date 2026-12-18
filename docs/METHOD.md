@@ -15,9 +15,13 @@ Martyrs only: people the *Dictionary of Martyrs: India's Freedom Struggle (1857â
 - Checks: every bold name is one entry; names run alphabetically in every part.
 - Appendix A and B tables (Vol. 1 Part II) are read row by row, with ditto marks resolved.
 
-## 2. One record per person (`atlas/dedupe.py`)
+## 2. One record per person (`atlas/dedupe.py`, `data/manual/duplicates.csv`)
 
-Two entries are one person only if they come from different parts, the names are at least 90% alike and the fathers at least 85% alike. Without fathers, the names, place, a year and the fate must all agree. 17 people were merged, for example Mangal Pande and Chandrashekhar Azad.
+Entries are merged only where a reader has compared both entries and recorded the verdict in `data/manual/duplicates.csv` (columns a, b, decision `same` or `different`, reason). No rule merges on its own: an earlier name-and-father rule joined Ganda Singh s/o Sham Singh (Jallianwala Bagh, 1919) with Ganda Singh s/o Hukam Singh (Nankana Sahib, 1921), so it was withdrawn.
+
+`candidates()` and the review scan propose pairs with alike names plus agreeing evidence: father (given name compared, not only "Singh"), mother, army number, birth year, age, village, or an exact date that few entries share. A pair is rejected when the evidence conflicts: different fathers, different hanging dates, or deaths in different years or events. Common names at mass events (Jallianwala Bagh, Nankana Sahib, Delhi 1857) are not merged on a shared date alone.
+
+Result: 81 pairs confirmed as one person (within a part and across volumes), 18 confirmed as different people. Each merged person keeps every spelling (`alt_names`) and every page (`sources`). Where two entries for one person disagree (Aziz Shah: killed 1931 or 1939), both pages stay cited.
 
 ## 3. Places (`atlas/gazetteer.py`)
 
@@ -40,7 +44,7 @@ Order of trust:
 
 Old British spellings (Humeerpoor, Ghazeepoor, Allygurh, Furruckabad) are matched by a consonant key plus a similarity check. Names in brackets ("Bijnaur [Bijnor]", "Saugor (Sagar)") are all tried. State and province names are never taken for towns.
 
-The point is then placed in a present-day district by point-in-polygon on the LGD boundaries, which follow the official map: Mirpur and Muzaffarabad lie in Jammu and Kashmir, and Gilgit-Baltistan and Aksai Chin in Ladakh. In Pakistan and Bangladesh the GeoNames district is used, else the nearest district centre within 100 km.
+The point is then placed in a present-day district by point-in-polygon on the LGD boundaries, which follow the official map: Mirpur and Muzaffarabad lie in Jammu and Kashmir, and Gilgit-Baltistan and Aksai Chin in Ladakh. In Pakistan and Bangladesh the point is placed by point-in-polygon on the geoBoundaries ADM2 district boundaries (`data/geo/raw/gb/`, CC BY 4.0); only a point outside every polygon falls back to the GeoNames district or the nearest district centre within 100 km.
 
 ## 5. Not placed
 

@@ -9,7 +9,7 @@ with sync_playwright() as p:
  page.goto(pathlib.Path(sys.argv[1]).resolve().as_uri())
  page.wait_for_selector('#chart')
  page.fill('#q','Lyallpur')
- page.click('#results a[href="/district/PK-faisalabad-district/"]')
+ page.click('#results a[href="/district/PK-faisalabad/"]')
  page.wait_for_selector('#names li')
  print('Historic district',page.inner_text('h1'))
  page.click('#names li a >> nth=0')

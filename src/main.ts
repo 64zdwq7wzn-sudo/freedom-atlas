@@ -82,7 +82,7 @@ const init = async () => {
         ? d.moves.find((m) => m[0] === move)?.[1] || 0
         : d.count;
   const max = Math.max(...years.map((y) => o.bars[y] || 0));
-  const controls = ["atlas", "districts", "movements", "events", "about"];
+  const controls = ["atlas", "districts", "movements", "about"];
   $("#app").innerHTML = `<a href="#chart" class="skip">${t.skip}</a>
 <header><a class="brand" href="#atlas">${wheel}${t.brand}</a>
 <nav>${controls.map((c, i) => `<button data-nav="${c}" class="${i ? "" : "active"}">${t[c]}</button>`).join("")}</nav>
@@ -487,7 +487,10 @@ ${
   }
   const choose = (el) => {
     if (!el) return;
-    if (el.dataset.event) return navigate("/event/" + el.dataset.event + "/");
+    if (el.dataset.event)
+      return navigate(
+        href("movement", slug(events.find((m) => m.id === el.dataset.event)?.name || "")),
+      );
     const state = el.dataset.state,
       key = el.dataset.zone;
     if (key && key === district) return navigate("/district/" + key + "/");

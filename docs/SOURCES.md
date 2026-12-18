@@ -23,5 +23,6 @@ Volumes 1–4 came from culture.gov.in/dictionary-martyrs-indias-freedom-struggl
 | Present-day districts of India (785) | Local Government Directory boundaries, cleaned copy from [india-geodata](https://github.com/yashveeeeeeer/india-geodata) release `admin/districts`, `cleaned-LGD_Districts.parquet` | CC0 (release terms) | Point-in-district; the map. Follows the official boundary: Mirpur and Muzaffarabad in Jammu & Kashmir, Gilgit-Baltistan and Aksai Chin inside Ladakh |
 | Village points (576,430) | Survey of India village points, india-geodata release `admin/villages`, `SOI_VILLAGE_POINT.parquet` | CC0 | Locating villages named in entries |
 | Towns, old names, Pakistan and Bangladesh places | [GeoNames](https://www.geonames.org/) `IN.txt`, `PK.txt`, `BD.txt`, `admin1CodesASCII.txt`, `admin2Codes.txt` | CC BY 4.0 | Towns, alternate and historical names (e.g. Lyallpur), districts in Pakistan and Bangladesh |
+| Districts of Pakistan (126) and Bangladesh (64) | [geoBoundaries](https://www.geoboundaries.org/) ADM2, `geoBoundaries-PAK-ADM2.geojson`, `geoBoundaries-BGD-ADM2.geojson` (supplied by the owner) | CC BY 4.0 | Point-in-district for places now in Pakistan and Bangladesh |
 
 Raw files live in `data/geo/raw/` (git-ignored; large).

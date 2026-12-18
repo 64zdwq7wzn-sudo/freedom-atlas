@@ -56,7 +56,7 @@ Martyrs not placed on a district (owner's decision, 18 December 2026). Location 
 
 ## `search.json`
 
-`[{id, n: name, a: alt names, d: district, s: state or province, c: country, f: father}]` for all 12,977 martyrs.
+`[{id, n: name, a: alt names, d: district, s: state or province, c: country, f: father}]` for all 12,913 martyrs.
 
 ## `events.json`
 

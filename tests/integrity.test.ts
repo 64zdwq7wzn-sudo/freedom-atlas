@@ -18,11 +18,11 @@ const keys = (rows: any[]) => new Set(rows.map((d) => d.key));
 const ins = india.objects.districts.geometries;
 test("Summary and all district counts", () => {
   expect(summary).toMatchObject({
-    total: 12977,
-    placed: 10750,
-    province_lists: 2227,
+    total: 12913,
+    placed: 10700,
+    province_lists: 2213,
     districts_total: 856,
-    districts_with_martyrs: 514,
+    districts_with_martyrs: 513,
   });
   expect([
     people.length,
@@ -124,4 +124,14 @@ test("No simplified polygon in the national drawing wraps around the globe", () 
       )
       .map((f) => f.name),
   ).toEqual([]);
+});
+
+test("Each firing is an entry in the Events list with the same martyrs", () => {
+  for (const e of events) {
+    const tagged = people.filter((p) => p.movements.includes(e.name)).map((p) => p.id);
+    expect(tagged.sort()).toEqual([...e.people].sort());
+  }
+  expect(events.map((e) => e.name)).toEqual(["Jallianwala Bagh", "Qissa Khwani Bazaar"]);
+  const d = JSON.parse(requireFS.readFileSync("scripts/descriptions.json", "utf8"));
+  for (const e of events) expect(d[e.name]).toBeTruthy();
 });

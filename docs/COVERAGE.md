@@ -12,7 +12,9 @@ Source: the seven PDFs of *Dictionary of Martyrs: India's Freedom Struggle (1857
 | 4 | Bengal, Bihar, Jharkhand, Odisha, Assam and the North-East | 2,116 | more than 3,300 |
 | 5 | Andhra Pradesh, Telangana, Karnataka, Tamil Nadu, Kerala | 1,179 | more than 1,450 |
 
-12,873 named entries; 17 people listed in two volumes are merged (12,856). Volume 1 Part II adds Appendix A (37 people missing after Qissa Khwani Bazaar, Peshawar, 23 April 1930) and Appendix B (84 Indian National Army soldiers reported missing). Total: **12,977 martyrs**.
+12,873 named entries. The books print some martyrs twice: under two spellings from two source records (Charanji Lal and Churanji Lal), or the same entry in two volumes (Chandrashekhar Azad, Mangal Pande, Tatya Tope). 81 such pairs were confirmed by reading both entries, leaving 12,792 people. Volume 1 Part II adds Appendix A (37 people missing after Qissa Khwani Bazaar, Peshawar, 23 April 1930) and Appendix B (84 Indian National Army soldiers reported missing). Total: **12,913 martyrs**.
+
+Appendix names carry only a name and a province, so they are not matched to main entries: a name such as Hari Singh of Haryana fits up to eight INA entries.
 
 Every bold name at a column edge is one entry and names run in alphabetical order in each part, so no entry or page is skipped. The official figures are higher than the named entries for Volumes 1, 3, 4 and 5; the atlas shows the books' own entries.
 
@@ -20,13 +22,13 @@ Every bold name at a column edge is one entry and names run in alphabetical orde
 
 | Volume | Placed on a present-day district | District not recorded | Place not identified | Placed |
 |---|---|---|---|---|
-| 1 | 3,651 | 567 | 211 | 82.4% |
-| 2 | 3,487 | 261 | 193 | 88.5% |
-| 3 | 918 | 381 | 17 | 69.8% |
-| 4 | 1,631 | 400 | 83 | 77.2% |
-| 5 | 1,063 | 66 | 48 | 90.3% |
-| **All** | **10,750** | **1,675** | **552** | **82.8%** |
+| 1 | 3,639 | 564 | 210 | 82.5% |
+| 2 | 3,468 | 253 | 195 | 88.6% |
+| 3 | 912 | 378 | 17 | 69.8% |
+| 4 | 1,625 | 400 | 83 | 77.1% |
+| 5 | 1,056 | 64 | 49 | 90.3% |
+| **All** | **10,700** | **1,659** | **554** | **82.9%** |
 
-How the 10,750 were placed: town 5,384; old district's headquarters 3,057; village 1,757; event place (home not given; where the entry says they fought or died, inside their own region) 552.
+How the 10,700 were placed: town 5,372; old district's headquarters 3,039; village 1,748; event place (home not given; where the entry says they fought or died, inside their own region) 541. A person entered in two volumes is counted under the first.
 
-Martyrs not placed appear on "District not recorded in the official dictionary" lists on their province or state page (owner's decision, 18 December 2026). 514 of 856 districts have at least one martyr.
+Martyrs not placed appear on "District not recorded in the official dictionary" lists on their province or state page (owner's decision, 18 December 2026). 513 of 856 districts have at least one martyr.

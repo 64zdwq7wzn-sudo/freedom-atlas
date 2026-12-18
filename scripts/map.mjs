@@ -142,7 +142,7 @@ save("overview", {
   india: path(indiaLand),
   grid: path(grid),
   bars,
-  events: events.map(({ people, link_pattern, ...e }) => ({
+  events: events.map(({ people, link_pattern, unlink_pattern, ...e }) => ({
     ...e,
     center: proj([e.lon, e.lat]),
     count: people.length,

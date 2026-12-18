@@ -1,18 +1,18 @@
 {
- "total": 12977,
- "placed": 10750,
- "province_lists": 2227,
+ "total": 12913,
+ "placed": 10700,
+ "province_lists": 2213,
  "by_method": {
-  "town": 5384,
-  "old_district_hq": 3057,
-  "review": 2227,
-  "village": 1757,
-  "event_place": 552
+  "town": 5372,
+  "old_district_hq": 3039,
+  "review": 2213,
+  "village": 1748,
+  "event_place": 541
  },
  "by_reason": {
-  "no_district_recorded": 1675,
-  "place_not_identified": 552
+  "no_district_recorded": 1659,
+  "place_not_identified": 554
  },
- "districts_with_martyrs": 514,
+ "districts_with_martyrs": 513,
  "districts_total": 856
 }
