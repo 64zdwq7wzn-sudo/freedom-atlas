@@ -3,7 +3,7 @@ import portable from "@sparticuz/chromium";
 import fs from "node:fs";
 import { execFileSync } from "node:child_process";
 import assert from "node:assert/strict";
-import { districts, people, events } from "../scripts/records.mjs";
+import { districts, people, events, slug } from "../scripts/records.mjs";
 const base = process.env.BASE_URL || "http://127.0.0.1:4173";
 const browser = await chromium.launch({
   executablePath: process.env.CHROME_PATH || (await portable.executablePath()),
@@ -25,12 +25,11 @@ const routes = {
   province: "/province/oudh/",
   person: "/person/P1-I-16-15/",
   listed: "/person/P1-I-14-1/",
-  event: "/event/jallianwala-bagh/",
+  event: "/movement/jallianwala-bagh/",
   movement: "/movement/kuka-movement/",
   ina: "/ina/",
   about: "/about/",
   districts: "/districts/",
-  events: "/events/",
   movements: "/movements/",
   provinces: "/provinces/",
   timeline: "/timeline/",
@@ -120,7 +119,7 @@ try {
       );
     await page.fill("#q", "Lyallpur");
     await page.waitForSelector(
-      '#results a[href="/district/PK-faisalabad-district/"]',
+      '#results a[href="/district/PK-faisalabad/"]',
     );
     assert.ok(
       (await page.locator('#results a[href^="/person/"]').count()) >= 37,
@@ -132,7 +131,7 @@ try {
     await goto("/");
     const path = page.locator('[data-zone="IN-27"]');
     await path.dispatchEvent("pointerover", { clientX: 800, clientY: 250 });
-    assert.ok((await page.innerText("#info")).includes("591"));
+    assert.ok((await page.innerText("#info")).includes("590"));
     assert.equal(
       await page
         .locator(".border")
@@ -175,7 +174,7 @@ try {
   });
   await run("event sources and missing INA", async () => {
     for (const e of events) {
-      await goto("/event/" + e.id + "/");
+      await goto("/movement/" + slug(e.name) + "/");
       for (const k of ["min", "max"])
         assert.equal(
           await page

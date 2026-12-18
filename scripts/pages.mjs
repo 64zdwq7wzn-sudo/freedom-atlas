@@ -359,15 +359,7 @@ write(
       provItems(Object.keys(provinces).sort()),
   ),
 );
-write("/movements/", "Movements", baseList("movements", roll(o.moves.map(mr))));
-write(
-  "/events/",
-  "Events",
-  baseList(
-    "events",
-    roll(events.map((e) => item(url("event", e.id), e.name, e.date))),
-  ),
-);
+write("/movements/", "Events", baseList("movements", roll(o.moves.map(mr))));
 for (const [state, ds] of states) {
   const ps = ds.flatMap((d) => peopleBy.get(d.key) || []),
     ms = rollups(
@@ -422,7 +414,8 @@ for (const [name, ps] of Object.entries(provinces)) {
       roll(sorted(ps).map(pr)),
   );
 }
-for (const e of events) {
+// Firings (Jallianwala Bagh, Qissa Khwani Bazaar) are entries in the Events list; their pages add the date and death tolls.
+const firing = (e) => {
   const toll = (k) =>
     a(
       e["killed_" + k + "_url"],
@@ -432,41 +425,26 @@ for (const e of events) {
     " (" +
     esc(e["killed_" + k + "_source"]) +
     ")";
-  write(
-    url("event", e.id),
-    e.name,
-    crumb([a("/events/", T("events"))]) +
-      split(
-        "<h1>" +
-          esc(e.name) +
-          '</h1><p class="lead">' +
-          e.date +
-          '</p><p lang="en">' +
-          esc(e.what) +
-          "</p>" +
-          h2("deaths") +
-          "<p>" +
-          toll("min") +
-          " – " +
-          toll("max") +
-          "</p>",
-        nationalMap(
-          [e.lon, e.lat],
-          esc(e.place) +
-            (e.coords_note === "approximate" ? " · " + T("approx") : ""),
-        ),
-      ) +
-      h2("linked") +
-      "<p>" +
-      e.people.length +
-      "</p>" +
-      roll(sorted(e.people.map((id) => index.get(id))).map(pr)),
+  return (
+    '<p class="lead">' +
+    e.date +
+    " · " +
+    esc(e.place) +
+    (e.coords_note === "approximate" ? " · " + T("approx") : "") +
+    "</p>" +
+    h2("deaths") +
+    "<p>" +
+    toll("min") +
+    " – " +
+    toll("max") +
+    "</p>"
   );
-}
+};
 for (const [m, num] of o.moves) {
   const ps = people.filter((p) => p.movements.includes(m)),
     years = [...new Set(ps.flatMap((p) => p.years))].sort();
-  const ina = m === "Indian National Army";
+  const ina = m === "Indian National Army",
+    ev = events.find((e) => e.name === m);
   const body =
     crumb([a("/movements/", T("movements"))]) +
     split(
@@ -478,7 +456,9 @@ for (const [m, num] of o.moves) {
         T("linked") +
         '</p><p lang="en">' +
         esc(descriptions[m]) +
-        "</p><details><summary>" +
+        "</p>" +
+        (ev ? firing(ev) : "") +
+        "<details><summary>" +
         T("range") +
         "</summary>" +
         years.join(", ") +
@@ -694,7 +674,7 @@ for (const d of o.rows) {
     '<div class="inline"><button class="chip" id="print">' +
     T("print") +
     "</button>" +
-    ev.map((e) => a(url("event", e.id), e.name)).join("") +
+    ev.map((e) => a(url("movement", slug(e.name)), e.name)).join("") +
     "</div>";
   const fates = [...new Set(ps.map((p) => p.fate).filter(Boolean))].sort();
   body +=

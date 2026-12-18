@@ -3,7 +3,7 @@ import { icon, wheel } from "./icons";
 export function pages(t: any, lang: string, fetchJSON: any) {
   const $ = (s: string) => document.querySelector<HTMLElement>(s)!;
   const header = $("header");
-  header.innerHTML = `<a class="brand" href="/">${wheel}${t.brand}</a><nav>${["atlas", "districts", "movements", "events", "about"].map((c) => `<a href="/${c === "atlas" ? "" : c + "/"}">${t[c]}</a>`).join("")}</nav><div class="actions"><button id="lang" lang="${lang === "en" ? "hi" : "en"}">${icon("globe", 18)}${lang === "en" ? "हिन्दी" : "English"}</button><button aria-label="${t.menu}" id="menu">${icon("menu")}</button></div>`;
+  header.innerHTML = `<a class="brand" href="/">${wheel}${t.brand}</a><nav>${["atlas", "districts", "movements", "about"].map((c) => `<a href="/${c === "atlas" ? "" : c + "/"}">${t[c]}</a>`).join("")}</nav><div class="actions"><button id="lang" lang="${lang === "en" ? "hi" : "en"}">${icon("globe", 18)}${lang === "en" ? "हिन्दी" : "English"}</button><button aria-label="${t.menu}" id="menu">${icon("menu")}</button></div>`;
   $("#menu").onclick = () => $("nav").classList.toggle("open");
   $("#lang").onclick = () => {
     localStorage.setItem("language", lang === "hi" ? "en" : "hi");
