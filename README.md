@@ -38,12 +38,12 @@ python3 tests/offline.py ../Freedom-Martyrs-Atlas.html /path/to/chrome
 - data/public/ is the screened distribution copy. The source archive must never be copied into a public directory. scripts/sanitize.py documents the private preparation from a sibling raw/private/ directory. Do not run this step for ordinary builds. Any fresh source needs another review.
 - data/geo/ contains processed ADM2 and the joined base. See data/crosswalk_pk_bd.csv, evidence/coordinates.csv and evidence/geo.json. For optional geometry regeneration install Shapely 2.2, place the two original geoBoundaries GeoJSON files in ../raw/, prepare the private source as described above, and run node scripts/india.mjs, python3 scripts/geo.py and python3 scripts/borders.py.
 - tests/privacy.py accepts a private directory containing the seven original volume files and reports overlap IDs. The PDF texts remain local. The test does not need the three supplementary Who’s Who books.
-- docs/ contains the original project notes. Their pipeline commands and their original input cleanliness assertion describe the earlier handoff. This repository implements the website stage. The source check in evidence/source-checks.md supersedes that assertion.
-- screenshots/ and evidence/ document local verification. profile/ holds the card and case study for shreygol.vercel.app. Set its project link only after verifying the final host.
+- docs/ covers the original data pipeline and map design. For the final checks on published data, see [the source review](evidence/source-checks.md).
+- screenshots/ and evidence/ document local verification. profile/ holds the card and case study for shreygol.vercel.app.
 
 ## Publishing plan
 
-Published 18 December 2026 by the owner as a public repository (freedom-atlas). A request for written permission has been sent to the ICHR; the site shows facts and page references only. Vercel can build with npm run build and serve dist using vercel.json. The SITE_URL environment variable should be the final HTTPS origin without a trailing slash for canonical Open Graph links. VERCEL_URL is the preview fallback. Without either, image references stay root-relative.
+First published on 18 December 2026. A request for written permission has been sent to the ICHR; the site shows facts and page references only. Vercel can build with npm run build and serve dist using vercel.json. The SITE_URL environment variable should be the final HTTPS origin without a trailing slash for canonical Open Graph links. VERCEL_URL is the preview fallback. Without either, image references stay root-relative.
 
 The repository is connected to Vercel and deploys on push. After each deployment, run BASE_URL=https://freedommartyrsatlas.vercel.app npm run e2e and check the site on a phone and a desktop.
 
