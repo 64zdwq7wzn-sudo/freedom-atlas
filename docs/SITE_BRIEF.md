@@ -21,7 +21,7 @@ A free, searchable map of undivided India that answers: **who from my district g
 | Timeline | Martyrs by year on the map, 1857–1947 |
 | About and method | Sources, scope (martyrs only), copyright rule, matching method, accuracy, known limits, coverage table |
 
-## Map rules (owner's decisions)
+## Map rules
 
 - Base: undivided India as of 1947 as one land.
 - Present-day international borders: thin dotted lines with quiet labels "Pakistan since 1947" and "East Pakistan 1947, Bangladesh since 1971".
@@ -40,9 +40,9 @@ A free, searchable map of undivided India that answers: **who from my district g
 
 Phones (320 px) to desktop; no axe accessibility violations; keyboard use; reduced motion respected; one A4 print for a district page; load map and people per state, not all at once.
 
-## Data still needed for the build
+## Map and language resources
 
-1. **District shapes for display**: simplify `cleaned-LGD_Districts.parquet` (785 districts, CC0) into per-state TopoJSON.
-2. **Pakistan and Bangladesh district shapes**: geoBoundaries is unreachable from the workspace (Git LFS). Options: the owner downloads geoBoundaries ADM2 for PAK and BGD (open licence) and uploads them, or another open source is found.
-3. **1947 undivided-India outline and present-day international borders**: build the outline by merging India (LGD), Pakistan and Bangladesh shapes; borders as the shared edges.
-4. **Hindi interface strings**: to be written in the build.
+1. The map uses a simplified LGD dataset of 785 Indian districts.
+2. Pakistan and Bangladesh use geoBoundaries ADM2 layers. See [source credits](../NOTICE.md) for editions and licences.
+3. The overview combines the three sets of district boundaries. Shared edges mark present-day international borders.
+4. English and Hindi interface strings are in `i18n/`.
